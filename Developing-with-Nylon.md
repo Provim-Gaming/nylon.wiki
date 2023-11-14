@@ -28,6 +28,11 @@ You can do this by either adding these modules to your dependencies in `fabric.m
 "polymer-virtual-entity": "*",
 "polymer-resource-pack": "*"
 ```
+Finally, make sure to add this in your mod initializer to tell Polymer to add your mods resource assets to the resourcepack.
+```java
+PolymerResourcePackUtils.addModAssets("<modid>");
+PolymerResourcePackUtils.markAsRequired();
+```
 
 ## 2. Creating a model
 To create a model Nylon can use, you will first need to install [Blockbench](https://www.blockbench.net/) and the [Animated Java Blockbench Plugin](https://github.com/Animated-Java/animated-java#how-to-install).\
