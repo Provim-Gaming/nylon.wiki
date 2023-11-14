@@ -59,7 +59,7 @@ Anything extending `AbstractAjHolder` supports it.
 ### 4.1 Using the model: Entity Attachments
 Nylon has a lot of built-in support for using models attached to entities.\
 Writing a custom entity with model works mostly the same as writing one normally.\
-You just have to implement `AjEntity` and initialize a `EntityHolder` in the constructor with the model.\
+You just have to implement `AjEntity` and initialize a `EntityHolder` in the constructor with the model.
 
 Here's a simplified example of [this](https://github.com/Provim-Gaming/nylon/blob/main/src/test/java/org/provim/nylontest/entities/RedstoneGolem.java) in the Nylon Test Mod. Note that you will also have to [register](https://github.com/Provim-Gaming/nylon/blob/main/src/test/java/org/provim/nylontest/registries/MobRegistry.java) custom mobs.
 
