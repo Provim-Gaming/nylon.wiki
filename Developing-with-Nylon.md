@@ -30,7 +30,7 @@ You can do this by either adding these modules to your dependencies in `fabric.m
 ```
 Finally, make sure to add this in your mod initializer to tell Polymer to add your mods resource assets to the resourcepack.
 ```java
-PolymerResourcePackUtils.addModAssets("[YOUR_MOD_ID]");
+PolymerResourcePackUtils.addModAssets("YOUR_MOD_ID");
 PolymerResourcePackUtils.markAsRequired();
 ```
 
