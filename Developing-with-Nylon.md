@@ -90,7 +90,7 @@ public class RedstoneGolem extends Monster implements AjEntity {
 
 ### 4.2 Using the model: Other Attachments
 While Nylon is mostly targeted on entities, it is possible to attach model holders to other things.\
-Polymer provides a few of its own attachments, like ChunkAttachment and EntityAttachment.\
+Polymer provides a few of its own other attachments, like ChunkAttachment and BlockBoundAttachment.\
 You can attach your model holder to all of these aswell.
 
 ### 4.3 Using the model: Variants and Animations
