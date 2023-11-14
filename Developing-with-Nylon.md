@@ -51,7 +51,7 @@ Models in mod resources are referenced by identifier, in format `namespace:path`
 An example of how to add your model to mod resources can be found in the [Nylon Test Mod](https://github.com/Provim-Gaming/nylon/tree/main/src/test/resources).
 
 ## 4. Using the model
-To parse a model file by identifier into the game, you can use the utility methods in the `AjLoader` class.\
+To load a model file into the actual game, you can use the utility methods in the `AjLoader` class.\
 Models required in mods should be retrieved by ID, but its also possible to load files from the server.\
 Note that these models are **not** cached by Nylon. They are safe to reuse and you should cache them yourself.
 ```java
