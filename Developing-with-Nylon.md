@@ -31,7 +31,7 @@ You can do this by either adding these modules to your dependencies in `fabric.m
 
 ## 2. Creating a model
 To create a model Nylon can use, you will first need to install [Blockbench](https://www.blockbench.net/) and the [Animated Java Blockbench Plugin](https://github.com/Animated-Java/animated-java#how-to-install).\
-When Blockbench is setup, create a new `Animated Java Rig`, fill in the necessary options and set the exporter to `JSON Exporter`.\
+Once finished, create a new `Animated Java Rig`, fill in the required options and set the exporter to `JSON Exporter`.\
 From there you can create the model. If you aren't familiar with Animated Java yet, you can find their documentation [here](https://animated-java.dev/docs/home).
 
 Once you have finished the model, you can export it via the Animated Java menu with `Export Project`.\
