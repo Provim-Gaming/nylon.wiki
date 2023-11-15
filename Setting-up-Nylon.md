@@ -1,4 +1,3 @@
-## Setting up Nylon
 Merge these into your `build.gradle` file to add a dependency on Nylon.\
 Nylon requires certain [Polymer](https://polymer.pb4.eu/) modules aswell, which are included here.
 ```groovy
