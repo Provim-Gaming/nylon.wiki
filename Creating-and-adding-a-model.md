@@ -3,6 +3,9 @@ To create a model Nylon can use, you will first need to install [Blockbench](htt
 Once finished, create a new `Animated Java Rig`, fill in the required options and set the exporter to `JSON Exporter`.\
 From there you can create the model. If you aren't familiar with Animated Java yet, you can find their documentation [here](https://animated-java.dev/docs/home).
 
+Things to keep in mind while creating the model:
+- Head bones of mobs should have their names start with `head`, so Nylon can recognize it for head rotations.
+
 Once you have finished the model, you can export it via the Animated Java menu with `Export Project`.\
 This will produce a .json file and the files for the resourcepack.
 
