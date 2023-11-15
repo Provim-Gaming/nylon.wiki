@@ -9,5 +9,6 @@ fancy custom models, textures and animations made in [Blockbench](https://www.bl
 block / mob logic.
 
 Check out the other pages in the wiki to learn more!
-1. []()
-1. []()
+- [Setting up Nylon](https://github.com/Provim-Gaming/nylon/wiki/Setting-up-Nylon)
+- [Creating and adding a model](https://github.com/Provim-Gaming/nylon/wiki/Creating-and-adding-a-model)
+- [Using the model](https://github.com/Provim-Gaming/nylon/wiki/Using-the-model)
